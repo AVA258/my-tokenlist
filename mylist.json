@@ -233,6 +233,30 @@
       "logoURI": "https://static.tronscan.org/production/logo/TL5x9MtSnDy537FXKx53yAaHRRNdg9TkkA.png"
     },
      {
+      "symbol": "JTRX",
+      "name": "JTRX",
+      "address": "TE2RzoSV3wFK99w6J9UnnZ4vLfXYoxvRwP",
+      "chainId": 1,
+      "decimals": 8,
+      "logoURI": "https://static.tronscan.org/production/logo/TE2RzoSV3wFK99w6J9UnnZ4vLfXYoxvRwP.png"
+    },
+	{
+      "symbol": "FMC",
+      "name": "FMC",
+      "address": "TF8EjxT89LmcUNKV3fq55oeD5V44V7tjo2",
+      "chainId": 1,
+      "decimals": 8,
+      "logoURI": "https://static.tronscan.org/production/upload/logo/TF8EjxT89LmcUNKV3fq55oeD5V44V7tjo2.png?t=1619616095775"
+    },
+	{
+      "symbol": "BUSD",
+      "name": "BUSD",
+      "address": "TMz2SWatiAtZVVcH2ebpsbVtYwUPT9EdjH",
+      "chainId": 1,
+      "decimals": 18,
+      "logoURI": "https://static.tronscan.org/production/upload/logo/new/busd-coin1.png"
+    },
+     {
       "symbol": "PAYN",
       "name": "PAYN",
       "address": "TQYuR8FpmhMJK3ZpfoTgERjaZRywqMnFAH",
