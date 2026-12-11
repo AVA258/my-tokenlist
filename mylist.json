@@ -223,6 +223,14 @@
       "chainId": 1,
       "decimals": 18,
       "logoURI": "https://static.tronscan.org/production/upload/logo/new/TN3cfcFhLrdNZhMdHZVZ4z2XFWb7uB9CXg.jpg"
+    },
+        {
+      "symbol": "PAYN",
+      "name": "PAYN",
+      "address": "TQYuR8FpmhMJK3ZpfoTgERjaZRywqMnFAH",
+      "chainId": 1,
+      "decimals": 8,
+      "logoURI": "https://static.tronscan.org/production/upload/logo/new/TQYuR8FpmhMJK3ZpfoTgERjaZRywqMnFAH.jpg"
     }
   ]
 }
