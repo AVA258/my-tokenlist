@@ -10,7 +10,7 @@
 {"symbol": "NFT","name": "AINFT","address": "TFczxzPhnThNSqr5by8tvxsdCFRRz6cPNq","chainId": 1,"decimals": 6,"logoURI": "https://static.tronscan.org/production/upload/logo/TFczxzPhnThNSqr5by8tvxsdCFRRz6cPNq.png"},
 {"symbol": "WIN","name": "WINkLink","address": "TLa2f6VPqDgRE67v1736s7bJ8Ray5wYjU7","chainId": 1,"decimals": 6,"logoURI": "https://static.tronscan.org/profile_images/JKtJTydD_400x400.svg"},
 {"symbol": "WBTT","name": "Wrapped BitTorrent","address": "TKfjV9RNKJJCqPvBtK8L7Knykh7DNWvnYt","chainId": 1,"decimals": 6,"logoURI": "https://static.tronscan.org/production/logo/TKfjV9RNKJJCqPvBtK8L7Knykh7DNWvnYt.png"},
-{"symbol": "sTRX","name": "staked TRX","address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5","chainId": 1"decimals": 18,"logoURI": "https://static.tronscan.org/production/upload/logo/new/TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5.png"},
+{"symbol": "sTRX","name": "staked TRX","address": "TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5","chainId": 1,"decimals": 18,"logoURI": "https://static.tronscan.org/production/upload/logo/new/TU3kjFuhtEo42tsCBtfYUAZxoqQ4yuSLQ5.png"},
 {"symbol": "WTRX","name": "Wrapped TRX","address": "TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR","chainId": 1,"decimals": 6,"logoURI": "https://static.tronscan.org/production/upload/logo/TNUC9Qb1rRpS5CbWLmNMxXBjyFoydXjWFR.png?t=1598430824415"},
 {"symbol": "USDD","name": "Decentralized USD","address": "TXDk8mbtRbXeYuMNS83CfKPaYYT8XWv9Hz","chainId": 1,"decimals": 18,"logoURI": "https://static.tronscan.org/production/upload/logo/new/TXDk8mbtRbXeYuMNS83CfKPaYYT8XWv9Hz.png"},
 {"symbol": "TUSD","name": "TrueUSD","address": "TUpMhErZL2fhh4sVNULAbNKLokS4GjC1F4","chainId": 1,"decimals": 18,"logoURI": "https://static.tronscan.org/production/logo/TUpMhErZL2fhh4sVNULAbNKLokS4GjC1F4.png"},
