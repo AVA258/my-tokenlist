@@ -35,8 +35,8 @@
 {"symbol": "JTRX","name": "JTRX","address": "TE2RzoSV3wFK99w6J9UnnZ4vLfXYoxvRwP","chainId": 1,"decimals": 8,"logoURI": "https://static.tronscan.org/production/logo/TE2RzoSV3wFK99w6J9UnnZ4vLfXYoxvRwP.png"},
 {"symbol": "BUSD","name": "BUSD","address": "TMz2SWatiAtZVVcH2ebpsbVtYwUPT9EdjH","chainId": 1,"decimals": 18,"logoURI": "https://static.tronscan.org/production/upload/logo/new/busd-coin1.png"},
 {"symbol": "LIVE","name": "LIVE","address": "TVgAYofpQku5G4zenXnvxhbZxpzzrk8WVK","chainId": 1,"decimals": 6,"logoURI": "https://static.tronscan.org/production/upload/logo/TVgAYofpQku5G4zenXnvxhbZxpzzrk8WVK.png?t=1569566505980"},
-{"symbol": "S-OSK-TRX","name": "S-OSK-TRX","address": "TCkBkQBnSmsNXJvdn5ihPKUjUSHrjfT5xv","chainId": 1,"decimals": 6,"logoURI": "https://tronscan.org/images/logo_default_new_white_bg.svg"},
-{"symbol": "S-FIST-TRX","name": "S-FIST-TRX","address": "TFi3v5PtYRnVdC43qSvPR3upZhgreiURga","chainId": 1,"decimals": 6,"logoURI": "https://tronscan.org/images/logo_default_new_white_bg.svg"},
+{"symbol": "S-OSK-TRX","name": "S-OSK-TRX","address": "TCkBkQBnSmsNXJvdn5ihPKUjUSHrjfT5xv","chainId": 1,"decimals": 6,"logoURI": "https://static.tronscan.org/production/upload/logo/TCkBkQBnSmsNXJvdn5ihPKUjUSHrjfT5xv.png"},
+{"symbol": "S-FIST-TRX","name": "S-FIST-TRX","address": "TFi3v5PtYRnVdC43qSvPR3upZhgreiURga","chainId": 1,"decimals": 6,"logoURI": "https://static.tronscan.org/production/upload/logo/TFi3v5PtYRnVdC43qSvPR3upZhgreiURga.png"},
 {"symbol":"jsTRX","name": "jsTRX","address":"TJQ9rbVe9ei3nNtyGgBL22Fuu2xYjZaLAQ","chainId": 1,"Decimal":8,"logoURI": "https://static.tronscan.org/production/upload/logo/new/TJQ9rbVe9ei3nNtyGgBL22Fuu2xYjZaLAQ.png"},
 {"symbol": "FMC","name": "FMC","address": "TF8EjxT89LmcUNKV3fq55oeD5V44V7tjo2","chainId": 1,"decimals": 8,"logoURI": "https://static.tronscan.org/production/upload/logo/TF8EjxT89LmcUNKV3fq55oeD5V44V7tjo2.png?t=1619616095775"},
 {"symbol": "PAYN","name": "PAYN","address": "TQYuR8FpmhMJK3ZpfoTgERjaZRywqMnFAH","chainId": 1,"decimals": 8,"logoURI": "https://static.tronscan.org/production/upload/logo/new/TQYuR8FpmhMJK3ZpfoTgERjaZRywqMnFAH.png?t=1660129029358"}
