@@ -256,7 +256,7 @@
       "decimals": 18,
       "logoURI": "https://static.tronscan.org/production/upload/logo/new/busd-coin1.png"
     },
-	  {"Address":"TJQ9rbVe9ei3nNtyGgBL22Fuu2xYjZaLAQ","Symbol":"jsTRX","tokenDecimal":8},
+	  {"Address":"TJQ9rbVe9ei3nNtyGgBL22Fuu2xYjZaLAQ","Symbol":"jsTRX","Decimal":8},
      {
       "symbol": "PAYN",
       "name": "PAYN",
